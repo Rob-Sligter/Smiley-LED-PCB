@@ -28,6 +28,8 @@ My first PCB design! A smiley face board with LEDs that light up the outline, ey
 
 Gerber files and drill files are ready in the `mfr/` directory. BOM and position files are in `production/`.
 
+**PCBWay Recommendation**: I highly recommend [PCBWay](https://www.pcbway.com/) for manufacturing. They offer great service, quick turnaround times, and are very helpful. I especially appreciate the human contact through their message center—they personally confirm placements and part selections with you, ensuring everything is perfect before production.
+
 ## License
 
 Open source hardware - feel free to modify and share!

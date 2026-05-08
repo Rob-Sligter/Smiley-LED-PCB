@@ -2740,6 +2740,66 @@
 		)
 		(uuid "fe3c4eeb-4043-41ed-af43-87dd6dc5d4e4")
 	)
+	(label "GND"
+		(at 63.5 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d796c2f-c838-4e82-a56e-d27fa93bb7e8")
+	)
+	(label "3.3v"
+		(at 63.5 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f4a622a-2db0-4cf5-87fb-a3278722ae63")
+	)
+	(label "SIN"
+		(at 63.5 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a19dfcbe-cb25-4b3b-b375-4d82aec47b17")
+	)
+	(label "Blank"
+		(at 63.5 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be014aec-46dc-40f8-b430-af1692dac5d0")
+	)
+	(label "XLAT"
+		(at 63.5 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eaf17e6d-4efc-4094-9502-77a752e54cb5")
+	)
+	(label "SCLK"
+		(at 63.5 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd90c644-ce5b-4995-a050-40fc48d631e5")
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 137.16 86.36 0)
